@@ -1,0 +1,24 @@
+{
+  "extends": ["./node_modules/@dethdkn/ox-config/.oxlintrc.json"],
+  "rules": {
+    "vue/define-props-declaration": "off",
+    "import/exports-last": "off"
+  },
+  "overrides": [
+    {
+      "files": ["scripts/*.mjs"],
+      "rules": {
+        "typescript/no-unsafe-assignment": "off",
+        "typescript/no-unsafe-call": "off",
+        "typescript/no-unsafe-member-access": "off"
+      }
+    },
+    {
+      "files": ["server/utils/banco.ts"],
+      "rules": {
+        "node/no-sync": "off",
+        "security/detect-non-literal-fs-filename": "off"
+      }
+    }
+  ]
+}
