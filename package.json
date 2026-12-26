@@ -1,0 +1,37 @@
+{
+  "name": "matriz-tarot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare && node scripts/patch-nuxt-vite-builder.mjs",
+    "fmt": "oxfmt --check",
+    "fmt:fix": "oxfmt",
+    "lint": "oxlint --type-aware",
+    "lint:fix": "oxlint --type-aware --fix"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/mulish": "^5.3.1",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
+  },
+  "devDependencies": {
+    "@dethdkn/ox-config": "^1.0.26",
+    "@types/node": "^24.19.5",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "minimatch": "^11.0.27",
+    "tar": "^8.2.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
